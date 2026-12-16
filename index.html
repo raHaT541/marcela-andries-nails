@@ -1,319 +1,88 @@
-<!DOCTYPE html>
-<html lang="it">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marcela Andries Nails — Centro Unghie Centocelle, Roma</title>
-<meta name="description" content="Marcela Andries Nails: Centro unghie a Centocelle, vicino alla metro Mirti: trattamenti su misura per mani sempre impeccabili. Via Tor de' Schiavi, 140/B, Roma. Prenota su WhatsApp.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2230%22%20fill%3D%22%237a3b6e%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2241%22%20font-size%3D%2224%22%20font-family%3D%22Arial%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%3EMA%3C/text%3E%3C/svg%3E">
-<style>:root{--acc:#7a3b6e;--grad:linear-gradient(135deg,#a8558f,#5f2c55)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;font-size:15px;line-height:1.55;color:#2b2b2b;background:#fdfcfa}
-a{color:var(--acc);text-decoration:none}
-header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #eee;box-shadow:0 1px 6px rgba(0,0,0,.05)}
-.hwrap{max-width:960px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:9px}
-.logo .mark{width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex:0 0 auto}
-.logo .nm{font-size:17px;font-weight:700;letter-spacing:.2px;line-height:1.15}
-.logo .zn{font-size:12px;color:#888}
-nav{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
-nav a{font-size:13.5px;padding:6px 10px;border-radius:20px;color:#444;border:1px solid transparent}
-nav a.on{background:var(--acc);color:#fff}
-main{max-width:960px;margin:0 auto;padding:0 14px 30px}
-.page{display:none}.page.on{display:block}
-.hero{border-radius:0 0 18px 18px;background:var(--grad);color:#fff;padding:30px 18px 26px;text-align:center}
-.hero h1{font-size:26px;line-height:1.2;margin-bottom:8px}
-.hero p{font-size:14.5px;opacity:.95;max-width:560px;margin:0 auto 16px}
-.btn{display:inline-block;padding:8px 16px;border-radius:22px;font-size:14px;font-weight:600;border:1px solid transparent;cursor:pointer}
-.btn-w{background:#fff;color:var(--acc)}
-.btn-o{background:transparent;color:#fff;border-color:rgba(255,255,255,.85)}
-.btn-a{background:var(--acc);color:#fff}
-.btn-g{background:#fff;color:#444;border-color:#ddd}
-.btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-.sec{padding:22px 2px 4px}
-.sec h2{font-size:19px;margin-bottom:4px}
-.sec .sub{font-size:13.5px;color:#777;margin-bottom:14px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
-.card{border:1px solid #eee;border-radius:12px;padding:14px;background:#fff}
-.card h3{font-size:15px;margin-bottom:4px}
-.card p{font-size:13.5px;color:#666}
-.card .pr{font-weight:700;color:var(--acc);margin-top:6px;font-size:14px}
-.strip{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.chip{flex:1 1 150px;background:#fff;border:1px solid #eee;border-radius:12px;padding:11px 13px;font-size:13.5px}
-.chip b{display:block;font-size:13px;color:#888;font-weight:600;margin-bottom:2px}
-.grp{margin-bottom:18px}
-.grp h3{font-size:15.5px;margin-bottom:8px;padding-bottom:5px;border-bottom:2px solid var(--acc);display:inline-block}
-.row{display:flex;justify-content:space-between;gap:12px;padding:9px 2px;border-bottom:1px solid #f0ecea;font-size:14px}
-.row .d{color:#777;font-size:12.5px}
-.row .p{font-weight:700;white-space:nowrap;color:var(--acc)}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-.tile{border-radius:12px;min-height:110px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px}
-.tile-lb{color:#fff;font-size:13px;font-weight:600;text-align:center}
-.rev{border-left:3px solid var(--acc);background:#fff;border-radius:0 10px 10px 0;padding:12px 14px;margin-bottom:10px;font-size:14px}
-.rev b{font-size:13px}
-.rev .st{color:#e8a100;font-size:13px;letter-spacing:1px}
-table.hours{width:100%;border-collapse:collapse;font-size:14px}
-table.hours td{padding:7px 2px;border-bottom:1px solid #f0ecea}
-table.hours td:last-child{text-align:right;font-weight:600}
-form.bk{background:#fff;border:1px solid #eee;border-radius:12px;padding:16px;display:grid;gap:10px;max-width:520px}
-form.bk label{font-size:13px;font-weight:600;color:#555}
-form.bk input,form.bk select,form.bk textarea{width:100%;padding:9px 10px;border:1px solid #ddd;border-radius:8px;font-size:14px;font-family:inherit}
-form.bk textarea{min-height:64px;resize:vertical}
-.cta-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-footer{border-top:1px solid #eee;padding:18px 14px 26px;text-align:center;font-size:12.5px;color:#999;max-width:960px;margin:0 auto}
-footer .disc{font-size:12px;color:#aaa}
-@media(max-width:420px){.hero h1{font-size:22px}body{font-size:14px}.hwrap{padding:8px 10px}nav a{font-size:12.5px;padding:5px 8px}}
-</style>
+<!DOCTYPE html><html lang="it"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marcela Andries Nails — Studio unghie a Centocelle, Roma</title><meta name="description" content="Ricostruzione gel, copertura, semipermanente e pedicure a Centocelle, vicino alla metro Mirti.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%2317121F%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2742%27%20font-family%3D%27Georgia%27%20font-size%3D%2730%27%20fill%3D%27%23D4AF6A%27%20text-anchor%3D%27middle%27%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-size:16px;line-height:1.6;overflow-x:hidden;padding-bottom:78px}
+a{text-decoration:none;color:inherit}img,svg{max-width:100%}
+.hdr{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:10px;padding:10px 16px}
+.brand{flex:1;min-width:0;line-height:1.15}.brand b{font-size:17px;font-weight:800;white-space:nowrap}
+.brand small{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.75}
+.burger{width:48px;height:48px;flex:0 0 48px;border:0;cursor:pointer;font-size:22px;display:grid;place-items:center;background:none;color:inherit}
+.nav-d{display:none;gap:24px;font-size:15px;font-weight:600}
+@media(min-width:820px){.burger{display:none}.nav-d{display:flex}section{padding:84px 24px}.sticky{display:none}body{padding-bottom:0}}
+.mpanel{position:fixed;inset:0;z-index:90;display:none}.mpanel.open{display:block}
+.mpanel nav a{display:flex;align-items:center;min-height:54px;font-size:15.5px}
+section{padding:56px 20px}.wrap{max-width:1080px;margin:auto}
+input,select,textarea{width:100%;padding:14px;font-size:16px;margin:6px 0 14px;font-family:inherit;border:1px solid #0002;border-radius:10px;background:#fff;color:#222}
+label{font-size:14px;font-weight:600}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;gap:6px}
+.sticky a{display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:14.5px;line-height:1.15;min-height:42px;padding:9px 6px}
+footer{padding:34px 20px 20px;font-size:13px;opacity:.85}
 
-<style id="mfix">
-/* Mobile user-friendly override 2026-12-14 */
-html{-webkit-text-size-adjust:100%}
-img,video{max-width:100%;height:auto}
-@media (max-width:640px){
-  body{font-size:16px!important;line-height:1.6;padding-bottom:76px}
-  .wrap{padding-left:16px!important;padding-right:16px!important}
-  h1{font-size:31px!important;line-height:1.18!important}
-  h2{font-size:24px!important;line-height:1.25!important}
-  h3{font-size:18px!important}
-  p,li{font-size:16px}
-  small,.note,.sub{font-size:13.5px!important}
-  section{padding-top:34px!important;padding-bottom:34px!important}
-  .hero{padding-top:30px!important;padding-bottom:30px!important}
-  .hero p,.lead{font-size:16.5px!important;line-height:1.6}
-  header .topbar{padding-top:8px!important;padding-bottom:8px!important}
-  nav a{min-height:44px;display:inline-flex;align-items:center;font-size:14px!important;padding:8px 14px!important}
-  .btn,button,.btns a,.hero-cta a{min-height:50px;display:inline-flex;align-items:center;justify-content:center;font-size:15.5px!important;padding:12px 20px!important}
-  .btns,.hero-cta{flex-direction:column;align-items:stretch}
-  .btns .btn,.hero-cta .btn,.hero-cta a{width:100%}
-  input,select,textarea{font-size:16px!important;min-height:50px;padding:12px 14px!important;width:100%}
-  .grid,.cards,.serv-grid,.tiles,.spec-grid{grid-template-columns:1fr!important;gap:12px!important}
-  .card,.tile,.spec-card,.serv{padding:18px!important}
-  table{font-size:14.5px}
-  .tel-top{font-size:14px!important;padding:10px 4px}
-}
-html,body{overflow-x:hidden!important}
-#mfix-bar a{width:auto!important;max-width:none!important;min-width:0}
-article,.svc,.card,.tile,.spec-card,.serv,.hero-photo,.actionbar{max-width:100%!important;box-sizing:border-box!important}
-#mfix-bar{display:none}
-@media (max-width:640px){
-  #mfix-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:999;gap:8px;
-    padding:10px 12px calc(10px + env(safe-area-inset-bottom));
-    background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
-    border-top:1px solid rgba(0,0,0,.12);box-shadow:0 -4px 18px rgba(0,0,0,.10)}
-  #mfix-bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:50px;
-    border-radius:14px;font-size:15.5px;font-weight:700;text-decoration:none;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
-  #mfix-bar .mf-call{background:#1c1c1e;color:#fff}
-  #mfix-bar .mf-wa{background:#25d366;color:#fff}
-  #mfix-bar .mf-book{background:#b98a2f;color:#fff}
-}
-</style>
-<style id="mmenu">
-/* Mobile menu (hamburger) 2026-12-15 */
-#mmenu-btn,#mmenu-panel,#mmenu-backdrop{display:none}
-@media (max-width:768px){
-  header nav{display:none!important}
-  header .nav-cta,header .tel-top,header .btn{display:none!important}
-  header .wrap{padding-right:76px!important}
-  #mmenu-btn{display:flex;position:fixed;top:10px;right:12px;z-index:1004;
-    width:52px;height:48px;align-items:center;justify-content:center;
-    background:#1c1c1e;color:#fff;border:none;border-radius:14px;cursor:pointer;
-    font-size:24px;line-height:1;box-shadow:0 4px 16px rgba(0,0,0,.25);
-    font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
-  #mmenu-backdrop{display:block;position:fixed;inset:0;z-index:1002;
-    background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .25s}
-  #mmenu-panel{display:block;position:fixed;top:0;right:0;bottom:0;z-index:1003;
-    width:min(84vw,340px);background:#fff;color:#1c1c1e;
-    transform:translateX(105%);transition:transform .28s ease;
-    box-shadow:-8px 0 30px rgba(0,0,0,.25);overflow-y:auto;
-    padding:18px 18px calc(90px + env(safe-area-inset-bottom));
-    font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
-  body.mmenu-open{overflow:hidden}
-  body.mmenu-open #mmenu-backdrop{opacity:1;pointer-events:auto}
-  body.mmenu-open #mmenu-panel{transform:translateX(0)}
-  #mmenu-panel .mm-head{display:flex;align-items:center;justify-content:space-between;
-    font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#8a8a8e;
-    padding:4px 2px 14px;border-bottom:1px solid #eee}
-  #mmenu-close{width:48px;height:48px;border:none;background:#f2f2f4;border-radius:14px;
-    font-size:22px;cursor:pointer;color:#1c1c1e;display:flex;align-items:center;justify-content:center}
-  #mmenu-panel a,#mmenu-panel button.mm-link{display:flex;align-items:center;justify-content:space-between;
-    width:100%;min-height:56px;padding:14px 6px;font-size:18px;font-weight:600;color:#1c1c1e;
-    text-decoration:none;background:none;border:none;border-bottom:1px solid #f0f0f2;
-    cursor:pointer;text-align:left;font-family:inherit}
-  #mmenu-panel .mm-link .mm-arrow{color:#c7c7cc;font-size:20px}
-  #mmenu-panel .mm-current{color:#b98a2f}
-  #mmenu-panel .mm-cta{margin-top:18px;justify-content:center!important;background:#b98a2f!important;
-    color:#fff!important;border-radius:16px;border-bottom:none!important;min-height:54px}
-  #mmenu-panel .mm-call{margin-top:10px;justify-content:center!important;background:#1c1c1e!important;
-    color:#fff!important;border-radius:16px;border-bottom:none!important;min-height:54px}
-}
-</style>
-<style id="mhead-fix">
-/* Mobile header fix 2026-12-15: one menu only, compact logo+tagline */
-@media (max-width:768px){
-  header nav,header button,header .menu-btn,header .burger,header .call,header .callbtn,
-  header .mobile-nav,header .nav-cta,header .tel-top,header .cta,header a.btn{display:none!important}
-  header .wrap,header .hwrap,header .topbar,header .bar,header .nav-in,header .header-in{
-    display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:10px!important;
-    padding-top:8px!important;padding-bottom:8px!important;padding-right:72px!important;min-height:0!important}
-  header .logo,header .brand{display:flex!important;align-items:center!important;gap:9px!important;
-    min-width:0!important;max-width:100%!important;flex:1 1 auto!important;overflow:hidden!important;
-    font-size:17px!important;line-height:1.15!important;white-space:nowrap!important}
-  header .logo>span,header .brand>span,header .brand{min-width:0!important;overflow:hidden!important}
-  header .logo br,header .brand br{display:none!important}
-  header .logo img,header .brand img,header .mono img{height:38px!important;width:auto!important;
-    max-width:150px!important;max-height:38px!important;object-fit:contain!important;flex:0 0 auto!important}
-  header .logo svg,header .brand svg{width:36px!important;height:36px!important;flex:0 0 auto!important}
-  header .mark,header .logo-mark,header .mono{width:36px!important;height:36px!important;min-width:36px!important;
-    font-size:14px!important;display:flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important}
-  header .logo-name,header .name,header .brand-name,header .nm,header .logo b,header .brand b{
-    display:block!important;font-size:15.5px!important;line-height:1.15!important;white-space:nowrap!important;
-    overflow:hidden!important;text-overflow:ellipsis!important;max-width:calc(100vw - 140px)!important}
-  header .logo-sub,header .sub,header .brand-sub,header .zn,header .logo small,header .brand small,
-  header .logo>span>span:not(.name):not(.nm),header .brand>span>span:not(.name):not(.brand-name){
-    display:block!important;font-size:10.5px!important;line-height:1.2!important;letter-spacing:.07em!important;
-    white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;
-    max-width:calc(100vw - 140px)!important;margin-top:1px!important}
-  header .toli{font-size:20px!important}header .salon,header .eur{font-size:11px!important;letter-spacing:.1em!important}
-  #mmenu-btn{top:8px!important;right:12px!important;width:48px!important;height:44px!important}
-}
-</style>
-<style id="mhead-fix2">
-/* 2026-12-15 v3: static menu button, instant open, smaller menu font, tagline < name */
-@media (max-width:768px){
-  #mmenu-btn{touch-action:manipulation!important;-webkit-tap-highlight-color:transparent!important;user-select:none!important}
-  #mmenu-panel{transition:none!important;will-change:transform!important}
-  #mmenu-backdrop{transition:none!important}
-  #mmenu-close,.mm-link{touch-action:manipulation!important;-webkit-tap-highlight-color:transparent!important}
-  .mm-link{font-size:15.5px!important;font-weight:550!important;min-height:50px!important;padding:11px 6px!important}
-  .mm-link .mm-arrow{font-size:17px!important}
-  .mm-head{font-size:12px!important}
-  header .logo-name.logo-name.logo-name.logo-name,header .brand-name.brand-name.brand-name.brand-name,
-  header .name.name.name.name,header .nm.nm.nm.nm,header .logo b,header .brand b{
-    font-size:17px!important;line-height:1.15!important;font-weight:700!important}
-  header .brand{font-size:17px!important}
-  header .logo-sub,header .sub,header .brand-sub,header .zn,header .logo small,header .brand small,
-  header .logo>span>span:not(.name):not(.nm):not(.logo-name):not(.brand-name),
-  header .brand>span>span:not(.name):not(.brand-name):not(.logo-name):not(.nm){
-    font-size:9.5px!important;line-height:1.2!important;letter-spacing:.04em!important;font-weight:500!important}
-  header .topbar{padding-top:8px!important;padding-bottom:8px!important;min-height:0!important}
-  header .salon,header .eur{font-size:10px!important}
-}
-</style>
-</head>
-<body><!-- mmenu-static: button in HTML, visible on first paint --><div id="mmenu-backdrop"></div><div id="mmenu-panel" role="dialog" aria-label="Menu di navigazione"><div class="mm-head"><span>Menu</span><button id="mmenu-close" type="button" aria-label="Chiudi il menu">×</button></div><a class="mm-link mm-current" href="#home"><span>Home</span><span class="mm-arrow">›</span></a><a class="mm-link" href="#servizi"><span>Servizi &amp; Prezzi</span><span class="mm-arrow">›</span></a><a class="mm-link" href="#chi-siamo"><span>Chi Siamo</span><span class="mm-arrow">›</span></a><a class="mm-link" href="#contatti"><span>Contatti</span><span class="mm-arrow">›</span></a></div><button id="mmenu-btn" type="button" aria-label="Apri il menu" aria-expanded="false">☰</button>
-<header><div class="hwrap">
-<div class="logo"><span class="mark">MA</span><span><span class="nm">Marcela Andries Nails</span><br><span class="zn">Centro unghie · Centocelle, Roma</span></span></div>
-<nav>
-<a href="#home" data-p="home" class="on">Home</a>
-<a href="#servizi" data-p="servizi">Servizi &amp; Prezzi</a>
-<a href="#chi-siamo" data-p="chi-siamo">Chi Siamo</a>
-<a href="#contatti" data-p="contatti">Contatti</a>
-</nav></div></header>
-<main>
-<section class="page on" id="home">
-<div class="hero"><h1>Mani curate, stile su misura</h1><p>Centro unghie a Centocelle, vicino alla metro Mirti: trattamenti su misura per mani sempre impeccabili.</p>
-<div class="btns"><a class="btn btn-w" href="https://wa.me/393287877544?text=Buongiorno%21%20Vorrei%20prenotare%20un%20appuntamento%20presso%20Marcela%20Andries%20Nails.">Prenota su WhatsApp</a>
-<a class="btn btn-o" href="tel:+393287877544">Chiama 328 787 7544</a></div></div>
-<div class="sec"><h2>I nostri servizi</h2><p class="sub">Cura delle mani e dei piedi con prodotti professionali e igiene garantita.</p>
-<div class="cards"><div class="card"><h3>Ricostruzione gel</h3><p>Ricostruzione unghie in gel, effetto naturale.</p><div class="pr">da € 40</div></div><div class="card"><h3>Copertura gel</h3><p>Copertura in gel su unghia naturale.</p><div class="pr">€ 32</div></div><div class="card"><h3>Semipermanente mani</h3><p>Manicure con semipermanente.</p><div class="pr">€ 28</div></div><div class="card"><h3>Rimozione + manicure</h3><p>Rimozione semipermanente con manicure.</p><div class="pr">€ 23</div></div></div>
-<div class="strip">
-<div class="chip"><b>Dove siamo</b>Via Tor de' Schiavi, 140/B, 00172 Roma</div>
-<div class="chip"><b>Orari</b>Orari variabili · Lun 09:00–20:00</div>
-<div class="chip"><b>Telefono</b><a href="tel:+393287877544">+39 328 787 7544</a></div>
-</div>
-<div style="margin-top:16px"><a class="btn btn-a" href="#servizi">Vedi listino prezzi</a> <a class="btn btn-g" href="#contatti">Come raggiungerci</a></div>
+body{font-family:Manrope,system-ui,sans-serif;background:#17121F;color:#F2EAF6}
+.hdr{background:rgba(23,18,31,.92);backdrop-filter:blur(10px);border-bottom:1px solid #D4AF6A44}
+.logo{width:42px;height:42px;flex:0 0 42px;border:1px solid #D4AF6A;display:grid;place-items:center;font-family:Marcellus,serif;color:#D4AF6A;font-size:19px}
+.brand b{font-family:Marcellus,serif;font-weight:400;letter-spacing:.05em}
+.burger{border:1px solid #D4AF6A;border-radius:50%;width:46px;height:46px;flex-basis:46px;color:#D4AF6A;font-size:19px}
+.hero{padding:72px 20px 64px;text-align:center;background:radial-gradient(600px 300px at 50% -60px,#9B6DD655,transparent),#17121F}
+.kicker{letter-spacing:.34em;text-transform:uppercase;font-size:11px;color:#D4AF6A}
+h1{font-family:Marcellus,serif;font-weight:400;font-size:clamp(40px,10.5vw,76px);line-height:1.08;margin:18px 0}
+.rule{width:64px;height:1px;background:#D4AF6A;margin:22px auto}
+h2{font-family:Marcellus,serif;font-weight:400;font-size:clamp(29px,7vw,44px);margin-bottom:14px}
+.sub{max-width:540px;margin:auto;opacity:.82}
+.btn{display:inline-block;margin-top:26px;background:#D4AF6A;color:#17121F;padding:15px 32px;font-weight:800;letter-spacing:.05em;border:0;font-size:16px;cursor:pointer}
+.grid{display:grid;gap:14px}@media(min-width:820px){.grid{grid-template-columns:1fr 1fr}}
+.tile{border:1px solid #D4AF6A55;padding:24px;position:relative;background:#221A30}
+.tile .n{position:absolute;top:10px;right:16px;font-family:Marcellus,serif;font-size:34px;color:transparent;-webkit-text-stroke:1px #9B6DD6}
+.tile h3{font-family:Marcellus,serif;font-weight:400;font-size:22px;margin-bottom:6px;padding-right:44px}
+.tile p{opacity:.8;font-size:15px}.tile .pr{color:#D4AF6A;font-weight:800;margin-top:12px;display:block}
+.row{display:flex;align-items:baseline;padding:14px 0;border-top:1px solid #F2EAF622}.row .pr{margin-left:auto;color:#D4AF6A;font-weight:800;white-space:nowrap}
+.mpanel{background:#120D19;padding:22px}.mpanel .x{float:right;background:none;border:1px solid #D4AF6A;color:#D4AF6A;width:44px;height:44px;border-radius:50%;font-size:18px;cursor:pointer}
+.mpanel nav{clear:both;padding-top:40px}.mpanel nav a{font-family:Marcellus,serif;padding:8px 0;border-bottom:1px solid #D4AF6A33;justify-content:space-between}
+.mpanel nav a span{font-size:29px}.mpanel nav a i{color:#9B6DD6;font-style:normal}
+.sticky{background:rgba(23,18,31,.38);backdrop-filter:blur(14px);border-top:1px solid #D4AF6A66;padding:7px 10px calc(7px + env(safe-area-inset-bottom))}
+.sticky a{flex:1;border:1px solid #D4AF6A;color:#D4AF6A;text-transform:uppercase;letter-spacing:.06em}
+.sticky a:first-child{background:#D4AF6A;color:#17121F}
+input,select{background:#221A30;color:#F2EAF6;border-color:#D4AF6A55}
+.tel{font-family:Marcellus,serif;font-size:25px;color:#D4AF6A}.maplink{color:#9B6DD6;font-weight:700}.addr{font-size:18px}
+</style></head><body>
+<header class="hdr"><div class="logo">M</div><div class="brand"><b>Marcela Andries Nails</b><small>Studio unghie · Centocelle</small></div><nav class="nav-d"><a href="#servizi">Servizi</a><a href="#listino">Listino</a><a href="#chi-siamo">Chi siamo</a><a href="#prenota">Prenota</a><a href="#contatti">Contatti</a></nav><button class="burger" id="burger" aria-label="Apri menu">☰</button></header><div class="mpanel" id="mp"><button class="x" data-close aria-label="Chiudi menu">✕</button><nav><a href="#servizi"><span>Servizi</span><i>01</i></a><a href="#listino"><span>Listino</span><i>02</i></a><a href="#chi-siamo"><span>Chi siamo</span><i>03</i></a><a href="#prenota"><span>Prenota</span><i>04</i></a><a href="#contatti"><span>Contatti</span><i>05</i></a></nav></div><section class="hero"><div class="wrap"><p class="kicker">Centocelle · Metro Mirti</p>
+<h1>Mani curate,<br>stile su misura.</h1><div class="rule"></div>
+<p class="sub">Precisione, igiene e trattamenti costruiti sulla tua unghia. Niente di standard, tutto su misura.</p>
+<a class="btn" href="https://wa.me/393287877544?text=Ciao%2C%20vorrei%20prenotare%20un%20appuntamento.">Prenota su WhatsApp</a></div></section>
+<section id="servizi"><div class="wrap"><h2>Servizi</h2><div class="grid">
+<div class="tile"><span class="n">01</span><h3>Ricostruzione gel</h3><p>Allungamento in gel, effetto naturale, forma su misura.</p><span class="pr">da €40</span></div><div class="tile"><span class="n">02</span><h3>Copertura gel</h3><p>Protezione e struttura su unghia naturale.</p><span class="pr">€32</span></div><div class="tile"><span class="n">03</span><h3>Semipermanente</h3><p>Manicure completa con colore a lunga durata.</p><span class="pr">€28</span></div><div class="tile"><span class="n">04</span><h3>Rimozione + manicure</h3><p>Rimozione delicata e manicure completa.</p><span class="pr">€23</span></div>
+</div></div></section>
+<section id="listino"><div class="wrap"><h2>Listino</h2>
+<div class="row"><span>Manicure classica</span><span class="pr">€15</span></div><div class="row"><span>Pedicure semipermanente</span><span class="pr">€28</span></div><div class="row"><span>Ritocco gel</span><span class="pr">€35</span></div><div class="row"><span>Riparazione unghia</span><span class="pr">€5</span></div><div class="row"><span>Nail art</span><span class="pr">da €3</span></div><div class="row"><span>French / Baby boomer</span><span class="pr">da €5</span></div>
+<p style="opacity:.75">Prezzi indicativi, da confermare in studio.</p></div></section>
+<section id="chi-siamo"><div class="wrap"><h2>Chi siamo</h2>
+<p style="max-width:620px;opacity:.85">In Via Tor de' Schiavi, a pochi passi dalla metro Mirti: uno studio dove la ricostruzione in gel è una specialità, non un servizio tra tanti.</p></div></section>
+<section id="prenota" class=""><div class="wrap"><h2>Prenota</h2>
+<p class="sub">Scegli servizio, giorno e orario: la richiesta parte su WhatsApp, la conferma arriva in chat.</p>
+<form id="bf"><label>Servizio</label><select id="bs"><option>Ricostruzione gel</option><option>Copertura gel</option><option>Semipermanente</option><option>Rimozione + manicure</option><option>Pedicure</option><option>Manicure classica</option></select>
+<label>Giorno preferito</label><input type="date" id="bd">
+<label>Orario preferito</label><input type="time" id="bt">
+<label>Il tuo nome</label><input id="bn" placeholder="Nome e cognome">
+<button class="btn" type="submit">Invia su WhatsApp</button></form></div></section>
+<section id="contatti" class=""><div class="wrap"><h2>Dove siamo</h2>
+<p class="addr">Via Tor de' Schiavi 140/B, 00172 Roma</p><p>Lun 09:00–20:00 · altri giorni su appuntamento</p>
+<p><a class="tel" href="tel:+393287877544">+39 328 787 7544</a></p>
+<p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Marcela%20Andries%20Nails%20Via%20Tor%20de%27%20Schiavi%20140/B%2C%2000172%20Roma" target="_blank" rel="noopener">Apri in Google Maps →</a></p>
 </div></section>
-<section class="page" id="servizi">
-<div class="sec"><h2>Servizi &amp; Prezzi</h2><p class="sub">Prezzi indicativi: il costo finale dipende dalla lunghezza e dallo stato delle unghie. Prenota su WhatsApp per confermare.</p>
-<div class="grp"><h3>Manicure</h3><div class="row"><div>Manicure classica<div class="d">Manicure con smalto normale.</div></div><span class="p">€ 15</span></div><div class="row"><div>Manicure con semipermanente<div class="d">Manicure completa con semipermanente.</div></div><span class="p">€ 28</span></div><div class="row"><div>Rimozione semipermanente con manicure<div class="d">Rimozione e manicure completa.</div></div><span class="p">€ 23</span></div></div><div class="grp"><h3>Pedicure</h3><div class="row"><div>Pedicure con semipermanente<div class="d">Pedicure con semipermanente piedi.</div></div><span class="p">€ 28</span></div><div class="row"><div>Pedicure classica<div class="d">Pedicure con smalto normale.</div></div><span class="p">€ 25</span></div></div><div class="grp"><h3>Ricostruzione</h3><div class="row"><div>Ricostruzione unghie gel<div class="d">Allungamento in gel.</div></div><span class="p">da € 40</span></div><div class="row"><div>Copertura in gel unghia naturale<div class="d">Copertura protettiva in gel.</div></div><span class="p">€ 32</span></div><div class="row"><div>Ritocco gel<div class="d">Ritocco dopo 3–4 settimane.</div></div><span class="p">€ 35</span></div><div class="row"><div>Riparazione unghia<div class="d">Riparazione singola unghia.</div></div><span class="p">€ 5</span></div></div><div class="grp"><h3>Extra</h3><div class="row"><div>Nail art<div class="d">Decorazioni personalizzate.</div></div><span class="p">da € 3</span></div><div class="row"><div>French / Baby boomer<div class="d">Effetti french e baby boomer.</div></div><span class="p">da € 5</span></div></div></div></section>
-<section class="page" id="chi-siamo">
-<div class="sec"><h2>Chi Siamo</h2><p class="sub">Centocelle, Roma</p><p style="margin-bottom:14px">Marcela Andries Nails è il centro unghie di Via Tor de' Schiavi a Centocelle, a pochi minuti a piedi dalla fermata Mirti della metro C. Qui trovi trattamenti per le unghie studiati su misura per le tue esigenze, con manicure, ricostruzione in gel e pedicure.</p>
-<div class="gal"><div class="tile" style="background:linear-gradient(135deg,#c07aa8,#5f2c55)"><span class="tile-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M10 3h4M11 3v3l-1.5 2v9a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2V8L13 6V3"/><path d="M8.5 12h7"/></svg></span><span class="tile-lb">Semipermanente</span></div><div class="tile" style="background:linear-gradient(135deg,#d69ab8,#7a3b6e)"><span class="tile-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11V5.5a1.5 1.5 0 0 1 3 0V10m0-4.5v-1a1.5 1.5 0 0 1 3 0V10m0-4a1.5 1.5 0 0 1 3 0v7m0-3a1.5 1.5 0 0 1 3 0v5a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.3L4.6 15a1.6 1.6 0 0 1 2.6-1.8L8 14.5"/></svg></span><span class="tile-lb">Ricostruzione gel</span></div><div class="tile" style="background:linear-gradient(135deg,#a8558f,#4a2242)"><span class="tile-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span><span class="tile-lb">Nail art</span></div><div class="tile" style="background:linear-gradient(135deg,#e0a9c8,#7a3b6e)"><span class="tile-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8" r="3.2"/><circle cx="7" cy="13" r="3.2"/><circle cx="17" cy="13" r="3.2"/><circle cx="12" cy="12" r="1.4" fill="#fff"/></svg></span><span class="tile-lb">Pedicure</span></div><div class="tile" style="background:linear-gradient(135deg,#c07aa8,#5f2c55)"><span class="tile-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v7a5 5 0 0 0 10 0V6"/><path d="M7 6.5h2M17 6.5h-2"/><path d="M12 15v6"/></svg></span><span class="tile-lb">Cura dei piedi</span></div><div class="tile" style="background:linear-gradient(135deg,#d69ab8,#5f2c55)"><span class="tile-ic"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 11V5.5a1.5 1.5 0 0 1 3 0V10m0-4.5v-1a1.5 1.5 0 0 1 3 0V10m0-4a1.5 1.5 0 0 1 3 0v7m0-3a1.5 1.5 0 0 1 3 0v5a7 7 0 0 1-7 7h-1a7 7 0 0 1-6-3.3L4.6 15a1.6 1.6 0 0 1 2.6-1.8L8 14.5"/></svg></span><span class="tile-lb">Manicure</span></div></div>
-<div style="height:18px"></div><h2 style="font-size:17px;margin-bottom:10px">Cosa dicono le clienti</h2>
-<div class="rev"><span class="st">★★★★★</span><p>“Trattamento su misura, mani sempre curate e impeccabili. Personale gentile.”</p><b>— Elena</b></div><div class="rev"><span class="st">★★★★★</span><p>“Vicino alla metro Mirti, comodo e professionale. Torno volentieri.”</p><b>— Paola</b></div></div></section>
-<section class="page" id="contatti">
-<div class="sec"><h2>Contatti</h2><p class="sub">Prenota in pochi secondi: compila il modulo e invia la richiesta su WhatsApp.</p>
-<p style="margin-bottom:6px"><b>Indirizzo:</b> Via Tor de' Schiavi, 140/B, 00172 Roma</p>
-<p style="margin-bottom:6px"><b>Telefono:</b> <a href="tel:+393287877544">+39 328 787 7544</a></p>
-<p style="margin-bottom:12px"><b>WhatsApp:</b> <a href="https://wa.me/393287877544">Scrivici su WhatsApp</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Marcela+Andries+Nails+Via+Tor+de%27+Schiavi%2C+140%2FB+Roma" target="_blank" rel="noopener">Apri in Google Maps</a></p>
-<h3 style="font-size:15px;margin-bottom:6px">Orari di apertura</h3>
-<table class="hours"><tr><td>Lunedì</td><td>09:00 – 20:00</td></tr><tr><td>Martedì</td><td>09:00 – 16:00</td></tr><tr><td>Mercoledì</td><td>14:30 – 20:00</td></tr><tr><td>Giovedì</td><td>14:00 – 20:00</td></tr><tr><td>Venerdì</td><td>08:30 – 16:00</td></tr><tr><td>Sabato</td><td>08:30 – 20:00</td></tr><tr><td>Domenica</td><td>08:30 – 14:00</td></tr></table>
-<div style="height:18px"></div>
-<h3 style="font-size:15px;margin-bottom:8px">Prenota online</h3>
-<form class="bk" id="bk">
-<label>Nome e cognome<input name="nome" required placeholder="Es. Maria Rossi"></label>
-<label>Telefono<input name="tel" type="tel" placeholder="Es. 333 000 0000"></label>
-<label>Trattamento<select name="servizio"><option>Manicure classica</option><option>Manicure con semipermanente</option><option>Rimozione semipermanente con manicure</option><option>Pedicure con semipermanente</option><option>Pedicure classica</option><option>Ricostruzione unghie gel</option><option>Copertura in gel unghia naturale</option><option>Ritocco gel</option><option>Riparazione unghia</option><option>Nail art</option><option>French / Baby boomer</option></select></label>
-<label>Data preferita<input name="data" type="date"></label>
-<label>Orario preferito<select name="ora"><option>Mattina</option><option>Primo pomeriggio</option><option>Tardo pomeriggio</option><option>Sera</option></select></label>
-<label>Note<textarea name="note" placeholder="Allergie, richieste particolari, colore preferito…"></textarea></label>
-<button class="btn btn-a" type="submit">Invia richiesta su WhatsApp</button>
-</form></div></section>
-</main>
-<footer>
-<p><b>Marcela Andries Nails</b> · Via Tor de' Schiavi, 140/B, 00172 Roma · <a href="tel:+393287877544">+39 328 787 7544</a></p>
-<p class="disc">Sito dimostrativo — prezzi e orari indicativi, da confermare con il salone.</p>
-</footer>
-
+<footer><div class="wrap">Marcela Andries Nails · Via Tor de' Schiavi 140/B, 00172 Roma · Sito dimostrativo — prezzi e orari da confermare in negozio.</div></footer><div class="sticky"><a href="https://wa.me/393287877544?text=Ciao%2C%20vorrei%20prenotare%20un%20appuntamento.">WhatsApp</a><a href="#contatti">Orari &amp; mappa</a></div>
 <script>
-function show(){var h=(location.hash||'#home').replace('#','');if(!['home','servizi','chi-siamo','contatti'].includes(h))h='home';
-document.querySelectorAll('.page').forEach(function(s){s.classList.toggle('on',s.id===h)});
-document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.dataset.p===h)});window.scrollTo(0,0);}
-window.addEventListener('hashchange',show);show();
-document.getElementById('bk').addEventListener('submit',function(e){e.preventDefault();
-var f=new FormData(e.target);
-var msg='Buongiorno Marcela Andries Nails! Vorrei prenotare:%0A• Nome: '+encodeURIComponent(f.get('nome'))
-+'%0A• Telefono: '+encodeURIComponent(f.get('tel'))
-+'%0A• Trattamento: '+encodeURIComponent(f.get('servizio'))
-+'%0A• Data: '+encodeURIComponent(f.get('data')||'da concordare')
-+'%0A• Orario: '+encodeURIComponent(f.get('ora'))
-+'%0A• Note: '+encodeURIComponent(f.get('note')||'-');
-window.open('https://wa.me/393287877544?text='+msg,'_blank');});
-</script>
-
-<div id="mfix-bar"><a class="mf-call" href="tel:+393287877544">Chiama</a><a class="mf-wa" href="https://wa.me/393287877544?text=Buongiorno%21%20Vorrei%20prenotare%20un%20appuntamento%20presso%20Marcela%20Andries%20Nails." target="_blank" rel="noopener">WhatsApp</a><a class="mf-book" href="#contatti">Prenota</a></div>
-<script id="mmenu-fast">
-/* Bind static menu (already in HTML): pointerdown toggle, suppress follow-up click */
-(function(){
-  var btn=document.getElementById('mmenu-btn');
-  var close=document.getElementById('mmenu-close');
-  var backdrop=document.getElementById('mmenu-backdrop');
-  var panel=document.getElementById('mmenu-panel');
-  if(!btn||btn.dataset.fast) return;
-  btn.dataset.fast='1';
-  var last=0;
-  function toggle(open){
-    last=Date.now();
-    document.body.classList.toggle('mmenu-open',open);
-    btn.setAttribute('aria-expanded',open?'true':'false');
-    btn.setAttribute('aria-label',open?'Chiudi il menu':'Apri il menu');
-    btn.innerHTML=open?'\u00d7':'\u2630';
-  }
-  btn.addEventListener('pointerdown',function(e){
-    e.preventDefault();toggle(!document.body.classList.contains('mmenu-open'));
-  },{passive:false});
-  if(close) close.addEventListener('pointerdown',function(e){e.preventDefault();toggle(false);},{passive:false});
-  if(backdrop) backdrop.addEventListener('pointerdown',function(e){e.preventDefault();toggle(false);},{passive:false});
-  [btn,close,backdrop].forEach(function(el){
-    if(!el) return;
-    el.addEventListener('click',function(e){
-      if(Date.now()-last<600){e.preventDefault();e.stopImmediatePropagation();}
-    },true);
-  });
-  if(panel) panel.querySelectorAll('.mm-link').forEach(function(a){
-    a.addEventListener('click',function(e){
-      toggle(false);
-      var go=a.getAttribute('data-mm-go');
-      if(go){
-        e.preventDefault();
-        var orig=document.querySelector('header nav button[data-go="'+go+'"]');
-        if(orig) orig.click();
-      }
-    });
-  });
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')toggle(false);});
-})();
-</script>
-</body>
-</html>
+var p=document.getElementById('mp'),b=document.getElementById('burger');
+function tog(o){p.classList.toggle('open',o);document.body.style.overflow=o?'hidden':''}
+b.addEventListener('pointerdown',function(e){e.preventDefault();tog(true)});
+p.addEventListener('pointerdown',function(e){if(e.target===p||e.target.closest('[data-close]')||e.target.closest('a'))tog(false)});
+var bf=document.getElementById('bf');
+if(bf)bf.addEventListener('submit',function(e){e.preventDefault();
+var m='Ciao, vorrei prenotare: '+document.getElementById('bs').value;
+var d=document.getElementById('bd').value,t=document.getElementById('bt').value,n=document.getElementById('bn').value;
+if(d)m+=' il '+d;if(t)m+=' alle '+t;if(n)m+='. Sono '+n;
+window.open('https://wa.me/393287877544?text='+encodeURIComponent(m),'_blank');});
+</script></body></html>
